@@ -85,13 +85,19 @@ Fields:
 
 ### Install
 
-From npm:
+Prebuilt package from the GitHub Release (recommended):
 
 ```bash
-dsh plugin add dsh-auto-plugin-upgrade
+dsh plugin add https://github.com/xiaomingshidai/dsh-auto-plugin-upgrade/releases/download/v1.1.0/dsh-auto-plugin-upgrade.tgz
 ```
 
-pnpm skips releases younger than 24 hours unless the version is explicit, so right after the first publication use `dsh plugin add dsh-auto-plugin-upgrade@1.1.0`. You can also add the package in the Plugins page.
+Or install directly from the GitHub repository:
+
+```bash
+dsh plugin add https://github.com/xiaomingshidai/dsh-auto-plugin-upgrade
+```
+
+You can also add either address in the Plugins page. The package is not published to npm; npm is optional for DSH plugins and only affects storefront download counts, not installation or listing.
 
 The plugin is enabled by default once installed. After installing or updating a plugin from the registry yourself, the next DSH upgrade is what triggers the automatic update.
 
@@ -194,13 +200,19 @@ Windows 位于 `%USERPROFILE%\.dsh\auto-plugin-upgrade\state.json`，其他系�
 
 ### 安装
 
-从 npm 安装：
+从 GitHub Release 安装预构建包（推荐）：
 
 ```bash
-dsh plugin add dsh-auto-plugin-upgrade
+dsh plugin add https://github.com/xiaomingshidai/dsh-auto-plugin-upgrade/releases/download/v1.1.0/dsh-auto-plugin-upgrade.tgz
 ```
 
-pnpm 会跳过发布不足 24 小时的版本，除非写明版本号，所以首次发布后请用 `dsh plugin add dsh-auto-plugin-upgrade@1.1.0`。也可以在「插件」页面直接添加本包。
+或直接从 GitHub 仓库安装：
+
+```bash
+dsh plugin add https://github.com/xiaomingshidai/dsh-auto-plugin-upgrade
+```
+
+也可以在「插件」页面直接添加上述任一地址。本包未发布到 npm；npm 对 DSH 插件是可选的，只影响市场下载量统计，不影响安装与收录。
 
 安装后默认启用。你手动从注册表安装或更新插件不会触发本插件；下一次 DSH 升级才会触发自动更新。
 
