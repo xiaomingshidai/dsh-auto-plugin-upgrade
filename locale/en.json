@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Plugin auto-update after upgrade",
+    "detail": "docs/DETAIL.md",
+    "description": "When DeepSeek Harness starts on a new version, waits about 8 seconds, then checks every enabled plugin installed from the registry and updates it to the newest compatible stable release, one plugin at a time. Version lookups run up to 3 at a time with a 60-second limit each; a network or timeout failure is retried after 30 minutes, and an interrupted check runs again on the next start. Skips prerelease and deprecated versions, versions the registry marks incompatible with the running DSH, and official, Git, local, non-removable or self bundles. Never approves build scripts, grants version exemptions or shows notifications: an update that needs build-script approval fails and is reported as build-approval-required in the state file. Disabling this plugin stops the checks. Recent results are written to %USERPROFILE%\\.dsh\\auto-plugin-upgrade\\state.json (Windows), including each plugin's resulting version and whether the installed version was confirmed afterwards. Some updates still require an application restart."
+  }
+}

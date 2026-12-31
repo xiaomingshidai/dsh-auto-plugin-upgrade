@@ -1,0 +1,5 @@
+# One Host-only row: installed bundles put their patch layers over the profile.
+- insert:
+    - id: auto-plugin-upgrade
+      name: dsh-auto-plugin-upgrade
+      config: {}
